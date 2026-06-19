@@ -1,0 +1,15 @@
+{
+  "name": "dotnet-agent-skills",
+  "version": "1.0.0",
+  "description": "Clean .NET agent skill with concise responses and pragmatic MediatR guidance.",
+  "type": "module",
+  "bin": {
+    "dotnet-agent-skills": "./bin/install.js"
+  },
+  "files": [
+    "bin",
+    ".agent-skills",
+    "AGENTS.md"
+  ],
+  "license": "MIT"
+}
